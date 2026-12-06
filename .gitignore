@@ -1,0 +1,22 @@
+@'
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+*.log
+*.tmp
+*.bak
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+'@ | Set-Content "C:\XAU ALCHEMIST\.gitignore"

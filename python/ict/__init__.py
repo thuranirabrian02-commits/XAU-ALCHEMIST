@@ -26,6 +26,7 @@ from .swing_anchored_dealing_range_engine import SwingAnchoredDealingRangeEngine
 from .liquidity_raid_reclaim_engine import LiquidityRaidReclaimEngine, LiquidityRaidReclaimConfig
 from .fvg_consequent_encroachment_engine import FVGConsequentEncroachmentEngine, FVGConsequentEncroachmentConfig
 from .unicorn_model_engine import UnicornModelEngine, UnicornModelConfig
+from .silver_bullet_engine import SilverBulletEngine, SilverBulletConfig
 
 
 __all__ = [
@@ -85,5 +86,7 @@ __all__ = [
     "FVGConsequentEncroachmentConfig",
     "UnicornModelEngine",
     "UnicornModelConfig",
+    "SilverBulletEngine",
+    "SilverBulletConfig",
 
 ]

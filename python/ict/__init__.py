@@ -24,6 +24,7 @@ from .liquidity_inducement_engine import LiquidityInducementEngine, LiquidityInd
 from .displacement_liquidity_sequence_engine import DisplacementLiquiditySequenceEngine, DisplacementLiquiditySequenceConfig
 from .swing_anchored_dealing_range_engine import SwingAnchoredDealingRangeEngine, SwingAnchoredDealingRangeConfig
 from .liquidity_raid_reclaim_engine import LiquidityRaidReclaimEngine, LiquidityRaidReclaimConfig
+from .fvg_consequent_encroachment_engine import FVGConsequentEncroachmentEngine, FVGConsequentEncroachmentConfig
 
 __all__ = [
     "FVGEngine",
@@ -78,5 +79,7 @@ __all__ = [
     "SwingAnchoredDealingRangeConfig",
     "LiquidityRaidReclaimEngine",
     "LiquidityRaidReclaimConfig",
+    "FVGConsequentEncroachmentEngine",
+    "FVGConsequentEncroachmentConfig",
 
 ]

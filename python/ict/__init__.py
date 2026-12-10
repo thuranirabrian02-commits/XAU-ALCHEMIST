@@ -31,6 +31,7 @@ from .mss_retest_engine import MSSRetestEngine, MSSRetestConfig
 from .judas_swing_engine import JudasSwingEngine, JudasSwingConfig
 from .ote_retest_confirmation_engine import OTERetestConfirmationEngine, OTERetestConfig
 from .breaker_retest_confirmation_engine import BreakerRetestConfirmationEngine, BreakerRetestConfig
+from .ifvg_retest_confirmation_engine import IFVGRetestConfirmationEngine, IFVGRetestConfig
 
 
 __all__ = [
@@ -100,5 +101,7 @@ __all__ = [
     "OTERetestConfig",
     "BreakerRetestConfirmationEngine",
     "BreakerRetestConfig",
+    "IFVGRetestConfirmationEngine",
+    "IFVGRetestConfig",
 
 ]

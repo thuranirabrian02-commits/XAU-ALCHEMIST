@@ -28,6 +28,7 @@ from .fvg_consequent_encroachment_engine import FVGConsequentEncroachmentEngine,
 from .unicorn_model_engine import UnicornModelEngine, UnicornModelConfig
 from .silver_bullet_engine import SilverBulletEngine, SilverBulletConfig
 from .mss_retest_engine import MSSRetestEngine, MSSRetestConfig
+from .judas_swing_engine import JudasSwingEngine, JudasSwingConfig
 
 
 __all__ = [
@@ -90,6 +91,8 @@ __all__ = [
     "SilverBulletEngine",
     "SilverBulletConfig",
     "MSSRetestEngine",
-    "MSSRetestConfig"
+    "MSSRetestConfig",
+    "JudasSwingEngine",
+    "JudasSwingConfig",
 
 ]

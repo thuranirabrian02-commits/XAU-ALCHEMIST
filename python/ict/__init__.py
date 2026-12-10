@@ -29,6 +29,7 @@ from .unicorn_model_engine import UnicornModelEngine, UnicornModelConfig
 from .silver_bullet_engine import SilverBulletEngine, SilverBulletConfig
 from .mss_retest_engine import MSSRetestEngine, MSSRetestConfig
 from .judas_swing_engine import JudasSwingEngine, JudasSwingConfig
+from .ote_retest_confirmation_engine import OTERetestConfirmationEngine, OTERetestConfig
 
 
 __all__ = [
@@ -94,5 +95,7 @@ __all__ = [
     "MSSRetestConfig",
     "JudasSwingEngine",
     "JudasSwingConfig",
+    "OTERetestConfirmationEngine",
+    "OTERetestConfig",
 
 ]

@@ -30,6 +30,7 @@ from .silver_bullet_engine import SilverBulletEngine, SilverBulletConfig
 from .mss_retest_engine import MSSRetestEngine, MSSRetestConfig
 from .judas_swing_engine import JudasSwingEngine, JudasSwingConfig
 from .ote_retest_confirmation_engine import OTERetestConfirmationEngine, OTERetestConfig
+from .breaker_retest_confirmation_engine import BreakerRetestConfirmationEngine, BreakerRetestConfig
 
 
 __all__ = [
@@ -97,5 +98,7 @@ __all__ = [
     "JudasSwingConfig",
     "OTERetestConfirmationEngine",
     "OTERetestConfig",
+    "BreakerRetestConfirmationEngine",
+    "BreakerRetestConfig",
 
 ]

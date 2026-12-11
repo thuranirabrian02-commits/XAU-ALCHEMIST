@@ -35,6 +35,7 @@ from .ifvg_retest_confirmation_engine import IFVGRetestConfirmationEngine, IFVGR
 from .bpr_retest_confirmation_engine import BPRRetestConfirmationEngine, BPRRetestConfig
 from .order_block_retest_confirmation_engine import OrderBlockRetestConfirmationEngine, OrderBlockRetestConfig
 from .mitigation_block_retest_confirmation_engine import MitigationBlockRetestConfirmationEngine, MitigationBlockRetestConfig
+from .rejection_block_retest_confirmation_engine import RejectionBlockRetestConfirmationEngine, RejectionBlockRetestConfig
 
 
 __all__ = [
@@ -112,5 +113,7 @@ __all__ = [
     "OrderBlockRetestConfig",
     "MitigationBlockEngine",
     "MitigationBlockRetestConfig",
+    "RejectionBlockRetestConfirmationEngine",
+    "RejectionBlockRetestConfig",
 
 ]

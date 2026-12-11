@@ -33,7 +33,8 @@ from .ote_retest_confirmation_engine import OTERetestConfirmationEngine, OTERete
 from .breaker_retest_confirmation_engine import BreakerRetestConfirmationEngine, BreakerRetestConfig
 from .ifvg_retest_confirmation_engine import IFVGRetestConfirmationEngine, IFVGRetestConfig
 from .bpr_retest_confirmation_engine import BPRRetestConfirmationEngine, BPRRetestConfig
-from .order_block_retest_confirmation_engine import OrderBlockRetestConfirmationEngine, OrderBlockRetestConfig 
+from .order_block_retest_confirmation_engine import OrderBlockRetestConfirmationEngine, OrderBlockRetestConfig
+from .mitigation_block_retest_confirmation_engine import MitigationBlockRetestConfirmationEngine, MitigationBlockRetestConfig
 
 
 __all__ = [
@@ -109,5 +110,7 @@ __all__ = [
     "BPRRetestConfig",
     "OrderBlockRetestConfirmationEngine",
     "OrderBlockRetestConfig",
+    "MitigationBlockEngine",
+    "MitigationBlockRetestConfig",
 
 ]

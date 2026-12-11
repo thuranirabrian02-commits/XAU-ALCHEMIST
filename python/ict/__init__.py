@@ -32,6 +32,8 @@ from .judas_swing_engine import JudasSwingEngine, JudasSwingConfig
 from .ote_retest_confirmation_engine import OTERetestConfirmationEngine, OTERetestConfig
 from .breaker_retest_confirmation_engine import BreakerRetestConfirmationEngine, BreakerRetestConfig
 from .ifvg_retest_confirmation_engine import IFVGRetestConfirmationEngine, IFVGRetestConfig
+from .bpr_retest_confirmation_engine import BPRRetestConfirmationEngine, BPRRetestConfig
+from .order_block_retest_confirmation_engine import OrderBlockRetestConfirmationEngine, OrderBlockRetestConfig 
 
 
 __all__ = [
@@ -103,5 +105,9 @@ __all__ = [
     "BreakerRetestConfig",
     "IFVGRetestConfirmationEngine",
     "IFVGRetestConfig",
+    "BPRRetestConfirmationEngine",
+    "BPRRetestConfig",
+    "OrderBlockRetestConfirmationEngine",
+    "OrderBlockRetestConfig",
 
 ]
